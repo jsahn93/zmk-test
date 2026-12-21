@@ -1,7 +1,8 @@
-include:
-  # 1. Dongle (Central)
+﻿include:
+  # 1. Dongle (Central + ZMK Studio over USB)
   - board: nice_nano_v2
     shield: sofle_dongle
+    snippet: studio-rpc-usb-uart
     artifact-name: sofle_dongle
 
   # 2. Left Half (Forced to Peripheral)
